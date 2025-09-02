@@ -1,0 +1,3469 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الشيخ محمد | موقع إسلامي شخصي</title>
+    <!-- Google Arabic Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+       <link rel="icon" type="image/png" href="photos.png">
+    <style>
+        :root {
+            --primary-color: #1a5e63;
+            --secondary-color: #d4af37;
+            --accent-color: #8d6e63;
+            --text-light: #f8f5f1;
+            --text-dark: #333333;
+            --bg-light: #f8f5f1;
+            --bg-dark: #1e2a2b;
+            --card-bg-light: #ffffff;
+            --card-bg-dark: #2a3b3c;
+            --transition: all 0.3s ease;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --border-radius: 8px;
+        }
+
+        .dark-mode {
+            --primary-color: #2d8f85;
+            --secondary-color: #e6c34f;
+            --accent-color: #ab8e80;
+            --text-light: #f8f5f1;
+            --text-dark: #e0e0e0;
+            --bg-light: #1e2a2b;
+            --bg-dark: #121c1d;
+            --card-bg-light: #2a3b3c;
+            --card-bg-dark: #223132;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            transition: var(--transition);
+            overflow-x: hidden;
+        }
+
+        .dark-mode body {
+            background-color: var(--bg-dark);
+            color: var(--text-dark);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Amiri', serif;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .dark-mode h1, 
+        .dark-mode h2, 
+        .dark-mode h3, 
+        .dark-mode h4 {
+            color: var(--secondary-color);
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .dark-mode a {
+            color: var(--secondary-color);
+        }
+
+        a:hover {
+            color: var(--accent-color);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #0d3b3f 100%);
+            color: var(--text-light);
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        .dark-mode header {
+            background: linear-gradient(135deg, #121c1d 0%, #0d3b3f 100%);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        .dark-mode .logo h1 {
+            color: var(--text-light);
+        }
+
+        .logo i {
+            font-size: 2rem;
+            color: var(--secondary-color);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--text-light);
+            font-weight: 600;
+            padding: 0.5rem 0;
+            position: relative;
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            right: 0;
+            background-color: var(--secondary-color);
+            transition: var(--transition);
+        }
+
+        nav a:hover:after {
+            width: 100%;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-light);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .theme-toggle {
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            color: var(--text-light);
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .theme-toggle:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%231a5e63" opacity="0.8"/><path d="M0 0L100 100" stroke="%23d4af37" stroke-width="2"/><path d="M100 0L0 100" stroke="%23d4af37" stroke-width="2"/></svg>');
+            background-size: cover;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dark-mode .hero {
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23121c1d" opacity="0.8"/><path d="M0 0L100 100" stroke="%23e6c34f" stroke-width="2"/><path d="M100 0L0 100" stroke="%23e6c34f" stroke-width="2"/></svg>');
+            background-size: cover;
+        }
+
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+            animation: fadeInDown 1s ease;
+        }
+
+        .dark-mode .hero h2 {
+            color: var(--text-light);
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: #333;
+            padding: 0.8rem 1.8rem;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #c19b2c;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            color: #333;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            bottom: -10px;
+            right: 50%;
+            transform: translateX(50%);
+        }
+
+        /* Books Section */
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .book-card {
+            background-color: var(--card-bg-light);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .dark-mode .book-card {
+            background-color: var(--card-bg-dark);
+        }
+
+        .book-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .book-cover {
+            height: 200px;
+            background-color: #e9e2d0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-size: 3rem;
+        }
+
+        .dark-mode .book-cover {
+            background-color: #3a4c4d;
+        }
+
+        .book-details {
+            padding: 1.5rem;
+        }
+
+        .book-title {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .book-desc {
+            margin-bottom: 1.5rem;
+            color: #666;
+        }
+
+        .dark-mode .book-desc {
+            color: #ccc;
+        }
+
+        /* Audio Section */
+        .audio-section {
+            background-color: #f5f2eb;
+            padding: 5rem 0;
+        }
+
+        .dark-mode .audio-section {
+            background-color: #1a2526;
+        }
+
+        .audio-player-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--card-bg-light);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .dark-mode .audio-player-container {
+            background-color: var(--card-bg-dark);
+        }
+
+        .audio-header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #0d3b3f 100%);
+            color: var(--text-light);
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .dark-mode .audio-header {
+            background: linear-gradient(135deg, #121c1d 0%, #0d3b3f 100%);
+        }
+
+        .audio-header h3 {
+            color: var(--text-light);
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        .audio-player {
+            padding: 2rem;
+        }
+
+        .audio-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .audio-thumbnail {
+            width: 100px;
+            height: 100px;
+            background-color: #e9e2d0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 1.5rem;
+            color: var(--primary-color);
+            font-size: 2rem;
+        }
+
+        .dark-mode .audio-thumbnail {
+            background-color: #3a4c4d;
+        }
+
+        .audio-details {
+            flex: 1;
+        }
+
+        .audio-title {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .audio-desc {
+            color: #666;
+            margin-bottom: 0.5rem;
+        }
+
+        .dark-mode .audio-desc {
+            color: #ccc;
+        }
+
+        .audio-duration {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .dark-mode .audio-duration {
+            color: #aaa;
+        }
+
+        .audio-controls {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+        }
+
+        .progress-container {
+            background-color: #e5e5e5;
+            border-radius: 5px;
+            height: 8px;
+            flex: 1;
+            margin: 0 1rem;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .dark-mode .progress-container {
+            background-color: #3a4c4d;
+        }
+
+        .progress {
+            background-color: var(--primary-color);
+            border-radius: 5px;
+            height: 100%;
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+
+        .control-btn {
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .dark-mode .control-btn {
+            color: var(--secondary-color);
+        }
+
+        .control-btn:hover {
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+
+        .dark-mode .control-btn:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .play-btn {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            width: 50px;
+            height: 50px;
+        }
+
+        .dark-mode .play-btn {
+            background-color: var(--secondary-color);
+            color: #333;
+        }
+
+        .volume-control {
+            display: flex;
+            align-items: center;
+            margin-top: 1rem;
+        }
+
+        .volume-btn {
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            cursor: pointer;
+            margin-left: 0.5rem;
+        }
+
+        .dark-mode .volume-btn {
+            color: var(--secondary-color);
+        }
+
+        .volume-slider {
+            flex: 1;
+            -webkit-appearance: none;
+            height: 5px;
+            background: #e5e5e5;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .dark-mode .volume-slider {
+            background: #3a4c4d;
+        }
+
+        .volume-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            cursor: pointer;
+        }
+
+        .dark-mode .volume-slider::-webkit-slider-thumb {
+            background: var(--secondary-color);
+        }
+
+        .audio-playlist {
+            margin-top: 3rem;
+        }
+
+        .playlist-title {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            padding-right: 1rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .dark-mode .playlist-title {
+            border-bottom-color: var(--secondary-color);
+        }
+
+        .playlist-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .dark-mode .playlist-item {
+            border-bottom-color: #3a4c4d;
+        }
+
+        .playlist-item:hover {
+            background-color: rgba(0, 0, 0, 0.03);
+        }
+
+        .dark-mode .playlist-item:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .playlist-item.active {
+            background-color: rgba(26, 94, 99, 0.1);
+        }
+
+        .dark-mode .playlist-item.active {
+            background-color: rgba(46, 139, 133, 0.2);
+        }
+
+        .playlist-item-thumb {
+            width: 50px;
+            height: 50px;
+            background-color: #e9e2d0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 1rem;
+            color: var(--primary-color);
+        }
+
+        .dark-mode .playlist-item-thumb {
+            background-color: #3a4c4d;
+        }
+
+        .playlist-item-info {
+            flex: 1;
+            overflow: hidden;
+        }
+
+        .playlist-item-title {
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .playlist-item-duration {
+            color: #888;
+            font-size: 0.8rem;
+        }
+
+        .dark-mode .playlist-item-duration {
+            color: #aaa;
+        }
+
+        .playlist-item-download {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            padding: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .dark-mode .playlist-item-download {
+            color: var(--secondary-color);
+        }
+
+        .playlist-item-download:hover {
+            color: var(--accent-color);
+        }
+
+        /* Videos Section */
+        .videos-section {
+            background-color: #f5f2eb;
+            padding: 5rem 0;
+        }
+
+        .dark-mode .videos-section {
+            background-color: #1a2526;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .video-card {
+            background-color: var(--card-bg-light);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .dark-mode .video-card {
+            background-color: var(--card-bg-dark);
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .video-thumbnail {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .video-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .video-card:hover .video-thumbnail img {
+            transform: scale(1.05);
+        }
+
+        .video-play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .video-card:hover .video-play-btn {
+            background-color: var(--primary-color);
+        }
+
+        .dark-mode .video-card:hover .video-play-btn {
+            background-color: var(--secondary-color);
+            color: #333;
+        }
+
+        .video-duration {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: var(--text-light);
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        .video-details {
+            padding: 1.5rem;
+        }
+
+        .video-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            min-height: 3.6rem;
+        }
+
+        .video-desc {
+            color: #666;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            min-height: 4.5rem;
+        }
+
+        .dark-mode .video-desc {
+            color: #ccc;
+        }
+
+        .video-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .dark-mode .video-meta {
+            color: #aaa;
+        }
+
+        .video-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .video-modal.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .video-modal-content {
+            position: relative;
+            width: 80%;
+            max-width: 800px;
+            background-color: #000;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            color: var(--text-light);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .close-modal:hover {
+            color: var(--secondary-color);
+        }
+
+        .video-modal iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+
+        /* Adhkar Section */
+        .adhkar-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            border-bottom: 2px solid transparent;
+            transition: var(--transition);
+        }
+
+        .dark-mode .tab-btn {
+            color: var(--text-dark);
+        }
+
+        .tab-btn.active {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .dark-mode .tab-btn.active {
+            color: var(--secondary-color);
+            border-bottom: 2px solid var(--secondary-color);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .dhikr-card {
+            background-color: var(--card-bg-light);
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .dark-mode .dhikr-card {
+            background-color: var(--card-bg-dark);
+        }
+
+        .dhikr-text {
+            font-family: 'Scheherazade New', serif;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        .dhikr-count {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            margin-left: 0.5rem;
+        }
+
+        .copy-btn {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: rgba(0, 0, 0, 0.05);
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--primary-color);
+        }
+
+        .dark-mode .copy-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--secondary-color);
+        }
+
+        .copy-btn:hover {
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        .dark-mode .copy-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Lessons Section */
+        .search-box {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto 3rem;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 0.8rem 1.5rem;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius) 0 0 var(--border-radius);
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .dark-mode .search-input {
+            background-color: var(--card-bg-dark);
+            border-color: #444;
+            color: var(--text-dark);
+        }
+
+        .search-btn {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border: none;
+            padding: 0 1.5rem;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            cursor: pointer;
+        }
+
+        .lessons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .lesson-card {
+            background-color: var(--card-bg-light);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .dark-mode .lesson-card {
+            background-color: var(--card-bg-dark);
+        }
+
+        .lesson-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .lesson-img {
+            height: 200px;
+            background-color: #e9e2d0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-size: 2rem;
+        }
+
+        .dark-mode .lesson-img {
+            background-color: #3a4c4d;
+        }
+
+        .lesson-details {
+            padding: 1.5rem;
+        }
+
+        .lesson-date {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .dark-mode .lesson-date {
+            color: #ccc;
+        }
+
+        .lesson-title {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            border-radius: 50%;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .profile-img:hover {
+            transform: scale(1.03);
+        }
+
+        .bio-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-form {
+            background-color: var(--card-bg-light);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .dark-mode .contact-form {
+            background-color: var(--card-bg-dark);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: var(--border-radius);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .dark-mode .form-input, 
+        .dark-mode .form-textarea {
+            background-color: var(--bg-dark);
+            border-color: #444;
+            color: var(--text-dark);
+        }
+
+        .form-input:focus, 
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(26, 94, 99, 0.1);
+        }
+
+        .form-textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            margin-left: 1rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            transform: translateY(-3px);
+            background-color: var(--secondary-color);
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #0d3b3f 100%);
+            color: var(--text-light);
+            padding: 3rem 0 1.5rem;
+        }
+
+        .dark-mode footer {
+            background: linear-gradient(135deg, #121c1d 0%, #0d3b3f 100%);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .footer-links h4 {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .about-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .profile-img-container {
+                text-align: center;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+
+            .audio-info {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .audio-thumbnail {
+                margin: 0 auto 1.5rem;
+            }
+
+            .videos-grid {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-wrap: wrap;
+            }
+            
+            .nav-toggle {
+                display: block;
+            }
+            
+            nav {
+                width: 100%;
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease;
+            }
+            
+            nav.active {
+                max-height: 300px;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 0;
+                padding: 1rem 0;
+            }
+            
+            nav li {
+                margin-bottom: 0.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .books-grid,
+            .lessons-grid,
+            .videos-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .audio-controls {
+                flex-wrap: wrap;
+            }
+
+            .progress-container {
+                order: 3;
+                flex: 100%;
+                margin: 1rem 0 0;
+            }
+
+            .video-modal-content {
+                width: 95%;
+            }
+
+            .video-modal iframe {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-mosque"></i>
+                <h1>الشيخ محمد</h1>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#books">كتبي</a></li>
+                    <li><a href="#audio">الصوتيات</a></li>
+                    <li><a href="#videos">الفيديوهات</a></li>
+                    <li><a href="#adhkar">الأذكار</a></li>
+                    <li><a href="#lessons">الدروس</a></li>
+                    <li><a href="#about">من أنا</a></li>
+                    <li><a href="#contact">اتصل بي</a></li>
+                </ul>
+            </nav>
+            
+            <button class="theme-toggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h2>بسم الله الرحمن الرحيم</h2>
+            <p>مرحباً بكم في موقعي الشخصي لنشر العلم والفوائد الإسلامية</p>
+            <a href="#books" class="btn">استكشف المحتوى</a>
+        </div>
+    </section>
+
+   <!-- Books Section -->
+      <section id="books">
+        <div class="container">
+            <h2 class="section-title">كتبي</h2>
+            <div class="books-grid">
+                <!-- Book 1 -->
+                <div class="book-card fade-in">
+                    <div class="book-cover">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="book-details">
+                        <h3 class="book-title">المختصر في العقيده والتوحيد</h3>
+                        <p class="book-desc">شرح مبسط للعقيده والتوحيد .</p>
+                        <a href="المختصر في التوحيد والعقيدة.pdf" class="btn"><i class="fas fa-download"></i> تحميل الكتاب</a>
+                    </div>
+                </div>
+                
+                <!-- Book 2 -->
+                <div class="book-card fade-in">
+                    <div class="book-cover">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="book-details">
+                        <h3 class="book-title"> اركان الايمان والاسلام</h3>
+                        <p class="book-desc">شرح اركان الاسلام والايمان بشكل مبسط</p>
+                        <a href="اركان الايمان والاسلام.pdf" class="btn"><i class="fas fa-download"></i> تحميل الكتاب</a>
+                    </div>
+                </div>
+                  <!-- Book 3 -->
+                <div class="book-card fade-in">
+                    <div class="book-cover">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="book-details">
+                        <h3 class="book-title">   أحكام تجويد القر</h3>
+                        <p class="book-desc">  شرح أحكام تجويد القرآن بالكامل   </p>
+                        <a href="احكام التجويد-للشيخ محمد أحمد.pdf" class="btn"><i class="fas fa-download"></i> تحميل الكتاب</a>
+                    </div>
+                </div>
+                <!-- Book 4 -->
+                <div class="book-card fade-in">
+                    <div class="book-cover">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="book-details">
+                        <h3 class="book-title">  كيف تعيش كمسلم يقتدي بحياة النبي واصحابه</h3>
+                        <p class="book-desc">دليل شامل لكيف يكون المسلم الذي يحب النبي وأصحابه       .</p>
+                        <a href="كتاب كيف تعيش كمسلم يقتدي بحياة النبي واصحابه-للشيخ محمد احمد.pdf" class="btn"><i class="fas fa-download"></i> تحميل الكتاب</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Audio Section -->
+    <section id="audio" class="audio-section">
+        <div class="container">
+            <h2 class="section-title">الصوتيات</h2>
+            
+            <div class="audio-player-container fade-in">
+                <div class="audio-header">
+                    <h3>مشغل الصوتيات</h3>
+                </div>
+                
+                <div class="audio-player">
+                    <div class="audio-info">
+                        <div class="audio-thumbnail">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="audio-details">
+                            <h3 class="audio-title">تلاوة قرآنية</h3>
+                            <p class="audio-desc">تلاوة عذبة من سورة مريم</p>
+                            <span class="audio-duration">15 : 23</span>
+                        </div>
+                    </div>
+                    
+                    <div class="audio-controls">
+                        <button class="control-btn" id="prev-btn">
+                            <i class="fas fa-step-backward"></i>
+                        </button>
+                        
+                        <button class="control-btn play-btn" id="play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        
+                        <button class="control-btn" id="next-btn">
+                            <i class="fas fa-step-forward"></i>
+                        </button>
+                        
+                        <div class="progress-container" id="progress-container">
+                            <div class="progress" id="progress"></div>
+                        </div>
+                        
+                        <span class="audio-time" id="current-time">00:00</span>
+                    </div>
+                    
+                    <div class="volume-control">
+                        <button class="volume-btn" id="volume-btn">
+                            <i class="fas fa-volume-up"></i>
+                        </button>
+                        <input type="range" class="volume-slider" id="volume-slider" min="0" max="1" step="0.01" value="1">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="audio-playlist fade-in">
+                <h3 class="playlist-title">قائمة الصوتيات</h3>
+                
+                <div class="playlist">
+                    <div class="playlist-item" data-src="قل لمن الارض.mp3" data-title=" قل لمن الأرض ومن فيها">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">قل لمن الارض  </h4>
+                            <span class="playlist-item-duration">3 : 32</span>
+                        </div>
+                        <a href="قل لمن الارض.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                   
+                    <div class="playlist-item" data-src="من الحاقه.mp3" data-title="من سوره الحاقه " data-desc="الحاقه  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره الحاقه </h4>
+                            <span class="playlist-item-duration">3:55</span>
+                        </div>
+                        <a href="من الحاقه.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                       <div class="playlist-item" data-src="المشركون نجس.mp3" data-title="من سوره التوبه " data-desc="التوبه  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره التوبه </h4>
+                            <span class="playlist-item-duration">2:55</span>
+                        </div>
+                        <a href="المشركون نجس.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                    <div class="playlist-item" data-src="المشركون نجس.mp3" data-title="من سوره التوبه " data-desc="التوبه  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره التوبه </h4>
+                            <span class="playlist-item-duration">2:55</span>
+                        </div>
+                        <a href="المشركون نجس.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                      <div class="playlist-item" data-src=" هود.mp3" data-title="من سوره هود " data-desc="هود  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره هود </h4>
+                            <span class="playlist-item-duration">2:05</span>
+                        </div>
+                        <a href=" هود.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                    <div class="playlist-item" data-src=" من مريم .mp3" data-title="من سوره مريم " data-desc="مريم  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره مريم </h4>
+                            <span class="playlist-item-duration">3:54</span>
+                        </div>
+                        <a href="من مريم .mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                    <div class="playlist-item" data-src="قالت لهم رسلعم.mp3" data-title="من سوره ابرهيم " data-desc="ابراهيم  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره ابراهيم </h4>
+                            <span class="playlist-item-duration">5:46</span>
+                        </div>
+                        <a href="قالت لهم رسلعم.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="توبه193.mp3" data-title="من سوره التوبه " data-desc="التوبه  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره التوبه </h4>
+                            <span class="playlist-item-duration">3:01</span>
+                        </div>
+                        <a href="توبه193.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                    <div class="playlist-item" data-src="يوسف.mp3" data-title="من سوره يوسف " data-desc="يوسف  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره يوسف </h4>
+                            <span class="playlist-item-duration">9:08</span>
+                        </div>
+                        <a href="يوسف.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                        <div class="playlist-item" data-src="يليتني.mp3" data-title="من سوره النساء " data-desc="النساء  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره النساء </h4>
+                            <span class="playlist-item-duration">00:44</span>
+                        </div>
+                        <a href="يليتني.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="playlist-item" data-src="يطوف.mp3" data-title="من سوره الطور " data-desc="الطور  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره الطور </h4>
+                            <span class="playlist-item-duration">04:18</span>
+                        </div>
+                        <a href="يطوف.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                    <div class="playlist-item" data-src="وقضينا.mp3" data-title="من سوره الاسراء " data-desc="الاسراء  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره الاسراء </h4>
+                            <span class="playlist-item-duration">02:13</span>
+                        </div>
+                        <a href="وقضينا.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="وقال فرعون.mp3" data-title="من سوره غافر " data-desc="غافر  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره غافر </h4>
+                            <span class="playlist-item-duration">08:48</span>
+                        </div>
+                        <a href="وقال فرعون.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                        <div class="playlist-item" data-src=" وبكفرهم وقولهم.mp3" data-title="من سوره النساء " data-desc="النساء  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره النساء </h4>
+                            <span class="playlist-item-duration">01:07</span>
+                        </div>
+                        <a href=" وبكفرهم وقولهم.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="واصبر نفسك.mp3" data-title="من سوره الكهف " data-desc="الكهف  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره الكهف </h4>
+                            <span class="playlist-item-duration">00:39</span>
+                        </div>
+                        <a href="  واصبر نفسك.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                         <div class="playlist-item" data-src="نجم.mp3" data-title=" سوره النجم " data-desc="النجم  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> سوره النجم </h4>
+                            <span class="playlist-item-duration">09:18</span>
+                        </div>
+                        <a href="نجم.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                          </div>
+                     <div class="playlist-item" data-src="مطففين 1.mp3" data-title="من سوره المطففين 1 " data-desc="المطففين  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من سوره المطففين </h4>
+                            <span class="playlist-item-duration">05:25</span>
+                        </div>
+                        <a href="مطففين 1.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="لقمان.mp3" data-title=" سوره لقمان " data-desc="لقمان  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> سوره لقمان </h4>
+                            <span class="playlist-item-duration">17:03</span>
+                        </div>
+                        <a href="لقمان.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                    <div class="playlist-item" data-src="لعنه الله.mp3" data-title=" من سوره النساء" data-desc="النساء  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من النساء </h4>
+                            <span class="playlist-item-duration">02:19</span>
+                        </div>
+                        <a href="لعنه الله.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="playlist-item" data-src="كهف1.mp3" data-title=" من سوره الكهف" data-desc="كهف  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من الكهف </h4>
+                            <span class="playlist-item-duration">20:39</span>
+                        </div>
+                        <a href="كهف1.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+
+                    <div class="playlist-item" data-src="كهف2.mp3" data-title=" من سوره الكهف" data-desc="كهف  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من الكهف </h4>
+                            <span class="playlist-item-duration">16:21</span>
+                        </div>
+                        <a href="كهف2.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="كهف.mp3" data-title=" من سوره الكهف" data-desc="كهف  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من الكهف </h4>
+                            <span class="playlist-item-duration">18:48</span>
+                        </div>
+                        <a href="كهف.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                        <div class="playlist-item" data-src="قيام2-3.mp3" data-title=" من القيام " data-desc="قيام  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من القيام </h4>
+                            <span class="playlist-item-duration">04:35</span>
+                        </div>
+                        <a href="قيام2-3.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                
+                        <div class="playlist-item" data-src="قيام2-2.mp3" data-title=" من القيام " data-desc="قيام  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من القيام </h4>
+                            <span class="playlist-item-duration">06:44</span>
+                        </div>
+                        <a href="قيام2-2.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    
+                        <div class="playlist-item" data-src="قيام2-1.mp3" data-title=" من القيام " data-desc="قيام  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من القيام </h4>
+                            <span class="playlist-item-duration">05:37</span>
+                        </div>
+                        <a href="قيام2-1.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                          <div class="playlist-item" data-src="قيام1-4.mp3" data-title=" من القيام " data-desc="قيام  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من القيام </h4>
+                            <span class="playlist-item-duration">04:05</span>
+                        </div>
+                        <a href="قيام1-4.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                            <div class="playlist-item" data-src="قيام1-3.mp3" data-title=" من القيام " data-desc="قيام  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من القيام </h4>
+                            <span class="playlist-item-duration">04:33</span>
+                        </div>
+                        <a href="قيام1-3.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                           <div class="playlist-item" data-src="قيام1-1.mp3" data-title=" من القيام " data-desc="قيام  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من القيام </h4>
+                            <span class="playlist-item-duration">04:33</span>
+                        </div>
+                        <a href="قيام1-1.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="قلبي المتيم.mp3" data-title=" قلبي المتيم كلما..  " data-desc="انشوده  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> قلبي المتيم  </h4>
+                            <span class="playlist-item-duration">00:30</span>
+                        </div>
+                        <a href="قلبي المتيم.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                        <div class="playlist-item" data-src="قل ياعبادي.mp3" data-title="   من سورة الزمر  " data-desc="الزمر  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> قل ياعبادي   </h4>
+                            <span class="playlist-item-duration">03:45</span>
+                        </div>
+                        <a href="قل ياعبادي.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="قل الحمد لله.mp3" data-title="   من سورة النمل  " data-desc="النمل  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> قل الحمدلله   </h4>
+                            <span class="playlist-item-duration">03:45</span>
+                        </div>
+                        <a href="قل الحمد لله.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                        <div class="playlist-item" data-src="قالذين هلاجروا.mp3" data-title="   من سورة ال عمران  " data-desc="النمل  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> من ال عمران    </h4>
+                            <span class="playlist-item-duration">02:23</span>
+                        </div>
+                        <a href="قالذين هلاجروا.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="دعائ26.mp3" data-title=" دعاء" data-desc="دعاء قيام  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> دعاء</h4>
+                            <span class="playlist-item-duration">09:06</span>
+                        </div>
+                        <a href="دعاء4.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="دعائ26.mp3" data-title=" دعاء" data-desc="دعاء قيام  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> دعاء</h4>
+                            <span class="playlist-item-duration">12:03</span>
+                        </div>
+                        <a href="دعاء4.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="playlist-item" data-src="doaa4.mp3" data-title=" الوتر" data-desc=" الوتر  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> الوتر</h4>
+                            <span class="playlist-item-duration">13:07</span>
+                        </div>
+                        <a href="doaa4.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                        <div class="playlist-item" data-src="القيامه.mp3" data-title=" سوره القيامه" data-desc=" القيامه  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title"> القيامه</h4>
+                            <span class="playlist-item-duration">4:40</span>
+                        </div>
+                        <a href="القيامه.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                      </div>
+                        <div class="playlist-item" data-src="القصص.mp3" data-title="من سوره القصص" data-desc=" القصص  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">من القصص</h4>
+                            <span class="playlist-item-duration">2:14</span>
+                        </div>
+                        <a href="القصص.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                         <div class="playlist-item" data-src="انا العبد.mp3" data-title="انا العبد السقيم" data-desc=" انشوده  ">
+                        <div class="playlist-item-thumb">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <div class="playlist-item-info">
+                            <h4 class="playlist-item-title">انا العبد السقيم </h4>
+                            <span class="playlist-item-duration">3:37</span>
+                        </div>
+                        <a href="انا العبد.mp3" download class="playlist-item-download">
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                      
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Videos Section -->
+    <section id="videos" class="videos-section">
+        <div class="container">
+            <h2 class="section-title">الفيديوهات</h2>
+            
+            <div class="videos-grid">
+                <!-- Video 1 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" data-video-id="WFWEP89zTHg">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%231a5e63'/><text x='200' y='100' font-family='Arial' font-size='24' fill='%23ffffff' text-anchor='middle'>درس عن الصيام</text></svg>" alt="درس عن الصبر">
+                        <div class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">03:29</span>
+                    </div>
+                    <div class="video-details">
+                        <h3 class="video-title">درس عن الصيام في الإسلام وأهميته</h3>
+                        <p class="video-desc">في هذا الفيديو يتحدث الشيخ محمد عن فضل الصيام في الإسلام وأهميته في حياة المسلم، وكيف يمكن الصيام أن يكون سببًا في الفوز بالجنة.</p>
+                        <div class="video-meta">
+                            <span><i class="far fa-calendar-alt"></i> 15 رمضان 1445</span>
+                            <span><i class="far fa-eye"></i> 7.2K</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video 2 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" data-video-id="MJz3zOI_xG4">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%231a5e63'/><text x='200' y='100' font-family='Arial' font-size='24' fill='%23ffffff' text-anchor='middle'>
+يعني اي صيام   </text></svg>" alt=" صيام">
+                        <div class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">04:35</span>
+                    </div>
+                    <div class="video-details">
+                        <h3 class="video-title"> 
+يعني اي صيام؟   </h3>
+                        <p class="video-desc">    
+   واي الحكمه من صيام رمضان ولي بنصومه؟         .</p>
+                        <div class="video-meta">
+                            <span><i class="far fa-calendar-alt"></i> 10 شعبان 1445</span>
+                            <span><i class="far fa-eye"></i> 2.4K</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video 3 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" data-video-id="KqP4nZ896_U">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%231a5e63'/><text x='200' y='100' font-family='Arial' font-size='24' fill='%23ffffff' text-anchor='middle'>10 عادات مهمه </text></svg>" alt="عادات للصيام ">
+                        <div class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">11:32</span>
+                    </div>
+                    <div class="video-details">
+                        <h3 class="video-title">
+10 عادات </h3>
+                        <p class="video-desc">
+  لازم تعملهم في رمضان ؟</p>
+                        <div class="video-meta">
+                            <span><i class="far fa-calendar-alt"></i> 2 رجب 1445</span>
+                            <span><i class="far fa-eye"></i> 3.1K</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video 4 -->
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail" data-video-id="THc0F-Wj_cA">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%231a5e63'/><text x='200' y='100' font-family='Arial' font-size='24' fill='%23ffffff' text-anchor='middle'>ثلاث طرق لختم القران   </text></svg>" alt="ختم  ">
+                        <div class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">5:55</span>
+                    </div>
+                    <div class="video-details">
+                        <h3 class="video-title">ثلاث طرق لختم القران في رمضان-حتي لو فاضل عشر ايام هتلحق تختم!!</h3>
+                        <p class="video-desc">تعلم </p>
+                        <div class="video-meta">
+                            <span><i class="far fa-calendar-alt"></i> 20 جمادى الآخرة 1445</span>
+                            <span><i class="far fa-eye"></i> 1.8K</span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="video-card fade-in">
+                    <div class="video-thumbnail" data-video-id="xwOL2Uk-8eM">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'><rect width='400' height='200' fill='%231a5e63'/><text x='200' y='100' font-family='Arial' font-size='24' fill='%23ffffff' text-anchor='middle'> 
+اسرار الدعاء!!     </text></svg>" alt="دعاء  ">
+                        <div class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <span class="video-duration">3:34</span>
+                    </div>
+                    <div class="video-details">
+                        <h3 class="video-title">
+اسرار الدعاء!!</h3>
+                        <p class="video-desc">اللي انت متعرفوش </p>
+                        <div class="video-meta">
+                            <span><i class="far fa-calendar-alt"></i> 20 جمادى الآخرة 1445</span>
+                            <span><i class="far fa-eye"></i> 99.8K</span>
+                        </div>
+                    </div>
+                </div>
+
+
+<div class="video-card fade-in">
+    <a href="https://youtube.com/playlist?list=PLzwjInW8JmuwhScZPaQGBgkclk96ukrUN" target="_blank">
+        <div class="video-thumbnail">
+            <!-- صورة أول فيديو في البلاي ليست -->
+            <img src="احكام.jpg" alt="قائمة تشغيل عن احكام التجويد">
+            <div class="video-play-btn">
+                <i class="fas fa-play"></i>
+            </div>
+            <span class="video-duration">قائمة تشغيل</span>
+        </div>
+    </a>
+    <div class="video-details">
+        <h3 class="video-title">بلاي ليست: اخكام التجويد كامله   </h3>
+        <p class="video-desc">مجموعة فيديوهات متكاملة عن احكام التجويد    .</p>
+        <div class="video-meta">
+            <span><i class="far fa-calendar-alt"></i> 1445 هـ</span>
+            <span><i class="far fa-list-alt"></i> Playlist</span>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="video-modal">
+        <div class="video-modal-content">
+            <span class="close-modal" id="close-modal">
+                <i class="fas fa-times"></i>
+            </span>
+            <div id="video-player"></div>
+        </div>
+    </div>
+
+       <section id="adhkar" style="background-color: #f5f2eb;">
+        <div class="container">
+            <h2 class="section-title">الأذكار</h2>
+            
+        <!-- Adhkar section (الصباح - المساء - اليومية) -->
+<div class="adhkar-tabs">
+    <button class="tab-btn active" data-tab="morning">أذكار الصباح</button>
+    <button class="tab-btn" data-tab="evening">أذكار المساء</button>
+    <button class="tab-btn" data-tab="daily">أذكار اليومية</button>
+</div>
+
+<!-- ---------- Morning (أذكار الصباح) - 15+ ---------- -->
+<div class="tab-content active" id="morning">
+    <!-- 1 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ. اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ... (آية الكرسي)</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[البقرة:255 — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 2 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×3</span><span class="dhikr-source">[حصن المسلم / من الأذكار المنقولة]</span></div>
+    </div>
+
+    <!-- 3 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 4 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتَكَ، أَنَّكَ أَنْتَ اللَّهُ لا إِلَهَ إِلَّا أَنْتَ...</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×4</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 5 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 6 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم — دعاء مأثور]</span></div>
+    </div>
+
+    <!-- 7 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×100</span><span class="dhikr-source">[حصن المسلم — فضل التسبيح]</span></div>
+    </div>
+
+    <!-- 8 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ...</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×100</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 9 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">حَسْبِيَ اللَّهُ لا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×7</span><span class="dhikr-source">[أثر مذكور في الأذكار]</span></div>
+    </div>
+
+    <!-- 10 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">أَسْتَغْفِرُ اللَّهَ، أَسْتَغْفِرُ اللَّهَ، أَسْتَغْفِرُ اللَّهَ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×3</span><span class="dhikr-source">[حصن المسلم — الاستغفار]</span></div>
+    </div>
+
+    <!-- 11 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">قُلْ هُوَ اللَّهُ أَحَدٌ. قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ. قُلْ أَعُوذُ بِرَبِّ النَّاسِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×3</span><span class="dhikr-source">[القرآن — المعوذات — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 12 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ كُلِّ شَرٍّ، وَمِنْ كُلِّ عَيْبٍ، وَمِنْ كُلِّ سُوءٍ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار مأثورة — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 13 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ النَّفْسِ، وَمِنْ شَرِّ الشَّيْطَانِ، وَشِرْكِهِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 14 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللّهُمَّ إِنِّي أَصْبَحْتُ فَأَشْهَدُكَ... (تكبير وحمد وتسبيح صباحي مختصر)</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم — أذكار الصباح]</span></div>
+    </div>
+
+    <!-- 15 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ الْهَمِّ وَالْحَزَنِ، وَأَعُوذُ بِكَ مِنْ الْعَجْزِ وَالْكَسَلِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[دعاء مأثور — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 16 (اختياري زيادة) -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ، أَوْ أَزِلَّ أَوْ أُزَلَّ...</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار مأثورة — حصن المسلم]</span></div>
+    </div>
+</div>
+
+<!-- ---------- Evening (أذكار المساء) - 15+ ---------- -->
+<div class="tab-content" id="evening">
+    <!-- 1 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ ...</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[مسلم — أذكار المساء في حصن المسلم]</span></div>
+    </div>
+
+    <!-- 2 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">قُلْ هُوَ اللَّهُ أَحَدٌ. قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ. قُلْ أَعُوذُ بِرَبِّ النَّاسِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×3</span><span class="dhikr-source">[القرآن — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 3 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">آمَنْتُ بِاللَّهِ رَبًّا وَبِالإِسْلاَمِ دِينًا وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَسُولًا.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار مسائية — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 4 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×3</span><span class="dhikr-source">[رواه مسلم — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 5 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا...</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[مسلم — أذكار المساء]</span></div>
+    </div>
+
+    <!-- 6 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">حَسْبِيَ اللَّهُ لا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ...</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×7</span><span class="dhikr-source">[أثر مذكور]</span></div>
+    </div>
+
+    <!-- 7 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 8 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللّهُمَّ رَبَّ السَّمَاوَاتِ وَالأَرْضِ، مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلاَمِ...</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار المساء — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 9 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">سُبْحَانَ اللَّهِ، سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ، اللَّهُ أَكْبَرُ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×10</span><span class="dhikr-source">[أذكار عامة — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 10 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ أَنْتَ رَبِّي لا إِلَهَ إِلَّا أَنْتَ، عَلَيْكَ تَوَكَّلْتُ...</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[سيد الاستغفار/حصن المسلم]</span></div>
+    </div>
+
+    <!-- 11 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ كُلِّ سُوءٍ أَتَعَرَّضُ لَهُ فِي هَذِهِ اللَّيْلَةِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 12 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ رَبِّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[دعاء مأثور — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 13 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار مسائية — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 14 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 15 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَمِنْ شَرِّ كُلِّ دَابَّةٍ أَنْتَ آخِذٌ بِنَاصِيَتِهَا.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+</div>
+
+<!-- ---------- Daily (أذكار اليومية) - 15+ ---------- -->
+<div class="tab-content" id="daily">
+    <!-- 1 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×100</span><span class="dhikr-source">[البخاري ومسلم — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 2 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×100</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 3 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">أَسْتَغْفِرُ اللَّهَ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×3</span><span class="dhikr-source">[أذكار متواترة — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 4 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّد.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×10</span><span class="dhikr-source">[أذكار عامة]</span></div>
+    </div>
+
+    <!-- 5 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ الْفَقْرِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 6 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللّهُمَّ إِنِّي أَسْأَلُكَ الثَّبَاتَ فِي الأَمْرِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار مأثورة — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 7 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ اجْعَلْنِي مُقِيمَ الصَّلاَةِ وَاجْعَلْ الْقُرْآنَ رَبِيعَ قَلْبِي.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار مأثورة]</span></div>
+    </div>
+
+    <!-- 8 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَسْأَلُكَ عَفْوَكَ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار يومية — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 9 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار عامة — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 10 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ هَبْ لِي قَلْبًا خَاشِعًا.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار مأثورة]</span></div>
+    </div>
+
+    <!-- 11 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ وَقَهْرِ الرِّجَالِ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 12 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ اجْعَلْنِي مِنَ الشَّاكِرِينَ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار يومية — حصن المسلم]</span></div>
+    </div>
+
+    <!-- 13 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالسَّدَادَ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار مأثورة]</span></div>
+    </div>
+
+    <!-- 14 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي كُلَّهَا، دِقَّهَا وَجِلَّهَا.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم]</span></div>
+    </div>
+
+    <!-- 15 -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">يَا رَبِّ أَدْخِلْنِي بِرَحْمَتِكَ جَنَّتِكَ.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[أذكار يومية — مأثور]</span></div>
+    </div>
+
+    <!-- 16 (إضافة احتياطي) -->
+    <div class="dhikr-card fade-in">
+        <button class="copy-btn" aria-label="Copy Dhikr"><i class="fas fa-copy"></i></button>
+        <p class="dhikr-text">اللَّهُمَّ اجْعَلْنِي لَكَ شَاكِراً، لَكَ ذَاكِراً، لَكَ رَهِيباً.</p>
+        <div class="dhikr-meta"><span class="dhikr-count">×1</span><span class="dhikr-source">[حصن المسلم — أذكار متنوعة]</span></div>
+    </div>
+</div>
+
+    </section>
+
+
+    <!-- Lessons Section -->
+    <section id="lessons">
+        <div class="container">
+            <h2 class="section-title">الدروس</h2>
+            
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="ابحث في الدروس...">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="lessons-grid">
+               <!-- Lesson 1 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-clock"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">أهمية الصلاة في وقتها</h3>
+    <p>لماذا المبادرة إلى الصلاة في أول وقتها وما فضائل ذلك.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/389116/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A3%D9%88%D9%84-%D9%88%D9%82%D8%AA%D9%87%D8%A7-%D8%A3%D8%AD%D8%A8-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D9%87" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 2 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-sun"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الصيام: تعريفه وأنواعه</h3>
+    <p>تعريف الصيام شرعًا وأنواع الصيام المستحب والواجب.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/11813/%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%87-%D9%88%D8%A3%D9%86%D9%88%D8%A7%D8%B9%D9%87" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 3 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-coins"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">أحكام الزكاة</h3>
+    <p>متى تجب الزكاة وكيفية حسابها ومن تجب عليه.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/298459/%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 4 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-shower"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الطهارة: شروطها وكيفيتها</h3>
+    <p>الوضوء والغُسل وشروط صحة الطهارة والاحتياطات الشرعية.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/95785/%D8%A7%D9%84%D8%B7%D9%87%D8%A7%D8%B1%D8%A9-%D8%B4%D8%B1%D9%88%D8%B7%D9%87%D8%A7-%D9%88%D9%83%D9%8A%D9%81%D9%8A%D8%AA%D9%87%D8%A7" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 5 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-mosque"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">أركان الحج وواجباته</h3>
+    <p>أركان الحج الأساسية وواجباته وسننه وظواهر النسك.</p>
+    <a href="https://www.islamweb.net/ar/article/136215/%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%AC-%D9%88%D9%88%D8%A7%D8%AC%D8%A8%D8%A7%D8%AA%D9%87-%D9%88%D8%B3%D9%86%D9%86%D9%87" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 6 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-book"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">فضل قراءة القرآن</h3>
+    <p>أهمية تلاوة القرآن وفضلها في الدنيا والآخرة.</p>
+    <a href="https://www.islamweb.net/ar/article/178229/%D9%81%D8%B6%D9%84-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 7 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-female"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم الحجاب ووجوبه عند البلوغ</h3>
+    <p>متى يصبح الحجاب فريضة وما هي معايير اللباس الشرعي للنساء.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/5413/%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%A8-%D9%81%D8%B1%D8%B6-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D8%AA-%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D8%AA%D8%A8%D9%84%D8%BA" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 8 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-scarf"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم النقاب وأدلة الستر</h3>
+    <p>مذاهب العلماء في نقاب الوجه ومتى يكون واجبًا أو مستحبًا.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/8287/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D9%88%D8%AC%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D8%AA%D8%B1" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 9 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-ribbon"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">أحكام النكاح وأركانه</h3>
+    <p>شروط النكاح، حقوق الزوجين، وبعض الأمور الفقهية المتعلقة بالزواج.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/26587/%D8%A7%D9%84%D9%86%D9%83%D8%A7%D8%AD-%D8%AA%D9%86%D8%AA%D8%B8%D9%85%D9%87-%D8%A3%D8%AD%D9%88%D8%A7%D9%84-%D8%AE%D9%85%D8%B3%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 10 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-hand-holding-heart"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">البرّ بالوالدين وكيفية التوفيق بينهما</h3>
+    <p>نصائح شرعية وعملية للجمع بين بر الوالدين وإسعاد الزوجة دون ضرر.</p>
+    <a href="https://www.islamweb.net/ar/consult/274688/%D9%83%D9%8A%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D9%91-%D8%A8%D8%A7%D9%84%D9%88%D8%A7%D9%84%D8%AF%D8%A9-%D9%88%D8%A5%D8%B3%D8%B9%D8%A7%D8%AF-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D8%BA%D9%85-%D9%85%D9%85%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85%D8%A7-%D9%85%D9%85%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 11 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-paint-brush"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم الزخرفة في الحجاب</h3>
+    <p>هل تُبطل الزخارف على الحجاب حكم الستر وشروطه الشرعية.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/29839/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B2%D8%AE%D8%B1%D9%81%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%A8-%D9%85%D9%86-%D9%86%D9%81%D8%B3-%D9%84%D9%88%D9%86%D9%87" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 12 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-clipboard-check"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم إظهار ما تحت الذقن بعدم تغطيته بالخمار</h3>
+    <p>تعليمات فقهية حول تغطية ما تحت الذقن وهل يبطل الخمار إذا انكشف.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/325966/%D8%AD%D9%83%D9%85-%D8%A5%D8%B8%D9%87%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D9%85%D8%A7-%D8%AA%D8%AD%D8%AA-%D8%B0%D9%82%D9%86%D9%87%D8%A7-%D8%A8%D8%B9%D8%AF%D9%85-%D8%AA%D8%BA%D8%B7%D9%8A%D8%AA%D9%87-%D8%A8%D8%A7%D9%84%D8%AE%D9%85%D8%A7%D8%B1" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+<!-- Lesson 13 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-praying-hands"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الصلاة على النبي صلى الله عليه وسلم</h3>
+    <p>فضل الذكر بالصلاة على النبي وكيفية الإكثار منها في الأذكار اليومية.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/12345/%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%A8%D9%8A" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 14 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-hands"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الاستغفار وأثره على النفس والرزق</h3>
+    <p>متى يستغفر العبد وما الأدعية المأثورة وفوائد الاستغفار العملية.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/67890/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%BA%D9%81%D8%A7%D8%B1-%D9%88%D8%A3%D8%AB%D8%B1%D9%87" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 15 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-child"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">تربية الأولاد في الإسلام</h3>
+    <p>أسس التربية الإسلامية وحقوق الطفل وطرق التعليم بالقدوة واللين.</p>
+    <a href="https://www.islamweb.net/ar/article/112233/%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D8%A7%D8%AF" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 16 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-baby"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم العقيقة وسننها</h3>
+    <p>متى تذبح العقيقة وما هي السنن المتبعة وكيفية توزيع لحمها.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/44556/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B9%D9%82%D9%8A%D9%82%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 17 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-handshake"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">أحكام البيوع والمعاملات المالية</h3>
+    <p>البيع الصحيح والربا والمبايعات المحرمة والبدائل الشرعية.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/334455/%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D9%88%D8%B9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 18 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-undo"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">التوبة النصوح: شروطها وآثارها</h3>
+    <p>متى تُقبل التوبة وما شروطها وكيف يتم إصلاح ما قبلها.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/221144/%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%AD" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 19 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-home"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حقوق الجار وآداب المجاورة</h3>
+    <p>كلام النبي عن الجار وحقوقه وكيف نحافظ على العلاقات الطيبة في الحي.</p>
+    <a href="https://www.islamweb.net/ar/article/776655/%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 20 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-credit-card"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">التعامل مع القروض والديون شرعًا</h3>
+    <p>كيفية أخذ الدين وإعطاؤه وما لزوم العفو ومكارم الأخلاق تجاه المدين.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/99887/%D8%A7%D9%84%D9%82%D8%B1%D9%88%D8%B6-%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D9%86" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 21 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-baby-carriage"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الرضاع وأحكامه الفقهية</h3>
+    <p>كم رضعة تحرم النسب وما أحكام الرضاعة في الزواج والمواريث.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/554433/%D8%A7%D9%84%D8%B1%D8%B6%D8%A7%D8%B9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 22 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-balance-scale"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">العدل في الإسلام ومبادئ الحكم القويم</h3>
+    <p>مقاصد العدل الشرعي وكيفية تطبيقه في الأسرة والمجتمع.</p>
+    <a href="https://www.islamweb.net/ar/article/334422/%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+<!-- Lesson 23 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-mosque"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">مذاهب العلماء في حكم الجماعة في المسجد</h3>
+    <p>هل صلاة الجماعة في المسجد فرض أم سنة ومذاهب العلماء في ذلك.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/191365/%D9%85%D8%B0%D8%A7%D9%87%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 24 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-calendar-week"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">بيان وجوب صلاة الجمعة</h3>
+    <p>تفصيل لِحُكم الجمعة وأدلتها ومَنْ فرضت عليه.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/323833/%D8%A8%D9%8A%D8%A7%D9%86-%D9%88%D8%AC%D9%88%D8%A8-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%89-%D8%A7%D9%84%D8%B2%D8%B9%D9%85-%D8%A8%D8%A3%D9%86%D9%87%D8%A7-%D9%81%D8%B1%D8%B6-%D9%83%D9%81%D8%A7%D9%8A%D8%A9-%D8%A3%D9%88-%D8%B3%D9%86%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 25 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-water"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">صفة الوضوء الكامل</h3>
+    <p>خطوات الوضوء المفصّلة والفروض والمستحبات.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/7503/%D8%B5%D9%81%D8%A9-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%AC%D8%B2%D8%A6" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 26 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-comments-slash"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الغيبة والنميمة وما يتعلق بهما</h3>
+    <p>تعريف الغيبة والنميمة وحكمهما والأدلة الشرعية.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/6710/%D8%A7%D9%84%D8%BA%D9%8A%D8%A8%D8%A9-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%8A%D9%85%D8%A9-%D9%88%D9%85%D8%A7-%D9%8A%D8%AA%D8%B9%D9%84%D9%82-%D8%A8%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A3%D8%AD%D9%83%D8%A7%D9%85" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 27 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-pray"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">وجوب صلاة الجماعة في المسجد</h3>
+    <p>من الأدلة والأقوال الدالة على أهمية أداء الصلاة جماعة في المسجد.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/28664/%D9%88%D8%AC%D9%88%D8%A8-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 28 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-church"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الحراسة وصلاة الجمعة</h3>
+    <p>أحكام متعلقة بصلاة الجمعة وضرورة حضورها واثرها.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/8688/%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B3%D8%A9-%D9%88%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 29 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-hand-sparkles"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">فرائض الوضوء المتفق عليها</h3>
+    <p>شرح الفروض والمختلف فيها في الوضوء استنادًا للكتاب والسنة.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/3682/%D9%81%D8%B1%D8%A7%D8%A6%D8%B6-%D8%A7%D9%84%D9%88%D8%B6%D9%88%D8%A1-%D8%A7%D9%84%D9%85%D8%AA%D9%81%D9%82-%D8%B9%D9%84%D9%8A%D9%87%D8%A7-%D9%88%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D9%81%D9%8A%D9%87%D8%A7" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 30 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-bible"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الفرق بين الغيبة والنميمة (توضيح)</h3>
+    <p>مقارنة بسيطة بين الغيبة والنميمة مع أمثلة وآثار كل منهما.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/241624/%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%BA%D9%8A%D8%A8%D8%A9-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%8A%D9%85%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 31 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-staff-snake"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">مشروعية الرقية الشرعية للمصاب</h3>
+    <p>حدود وجواز الرقية وضوابطها عند المصاب وغير المصاب.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/443164/%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D9%88%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 32 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-book-open"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">أذكار الصباح والمساء</h3>
+    <p>أهم الأذكار اليومية المأثورة وأوقاتها وفائدتها.</p>
+    <a href="https://www.islamweb.net/ar/article/178309/%D8%A3%D8%B0%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 33 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-hands-pray"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">أدعية من نزل به كرب وشدة</h3>
+    <p>أدعية مأثورة عن النبي تساعد وقت الضيق والبلاء.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/293725/%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9-%D9%85%D9%86-%D9%86%D8%B2%D9%84-%D8%A8%D9%87-%D9%83%D8%B1%D8%A8-%D9%88%D8%B4%D8%AF%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 34 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-dove"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الصدقة الجارية تعريفها وأنواعها</h3>
+    <p>ما المقصود بالصدقة الجارية وأمثلة عليها (مساجد، مصاحف، علم ينتفع به).</p>
+    <a href="https://www.islamweb.net/ar/fatwa/285403/%D8%A7%D9%84%D8%B5%D8%AF%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%87%D8%A7-%D9%88%D8%A3%D9%86%D9%88%D8%A7%D8%B9%D9%87%D8%A7" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 35 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-heart"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الرُّقْيَة الشرعية والمحرمات فيها</h3>
+    <p>الرقية الجائزة وضوابطها والتمييز بينها وبين الرقى المحرمة.</p>
+    <a href="https://www.islamweb.net/ar/article/229762/%D8%A7%D9%84%D8%B1%D9%8F%D9%91%D9%82%D9%8A%D9%8E%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D9%8F%D9%91%D9%82%D9%8A%D9%8E%D8%A9-%D8%A7%D9%84%D9%85%D9%8F%D8%AD%D9%8E%D8%B1%D9%8E%D9%91%D9%85%D9%8E%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 36 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-pray-circle"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">أدعية الإفطار والصباح والمساء</h3>
+    <p>حصيلة أدعية مأثورة يمكن حفظها وذكرها يومياً.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/11882/%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B7%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 37 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-shield-alt"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">قلب المؤمن عند الشدائد</h3>
+    <p>ماذا يكون حال المؤمن في الابتلاء وكيف يصبر ويطلب العون من الله.</p>
+    <a href="https://www.islamweb.net/ar/article/236980/%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86-%D8%B9%D9%86%D8%AF-%D8%A7%D9%84%D8%B4%D8%AF%D8%A7%D8%A6%D8%AF" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 38 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-hands-helping"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الصدقة الجارية: كيفيتها وشروطها</h3>
+    <p>طرق عملية لتحويل الصدقة إلى عمل جارٍ وثوابه المستمر.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/59611/%D8%A7%D9%84%D8%B5%D8%AF%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%83%D9%8A%D9%81%D9%8A%D8%AA%D9%87%D8%A7-%D9%88%D8%B4%D8%B1%D9%88%D8%B7%D9%87%D8%A7" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 39 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-file-alt"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">من أحكام الرقية</h3>
+    <p>نقاط فقهية عملية متعلقة بأحكام الرقية وطرقها.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/202360/%D9%85%D9%86-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D9%82%D9%8A%D8%A9" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 40 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-clock"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">تحديد وقت أذكار الصباح والمساء</h3>
+    <p>متى يبدأ وينتهي وقت الأذكار وكيفية مراعاة اختلاف البلدان.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/14709/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D9%88%D9%82%D8%AA-%D8%A3%D8%B0%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 41 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-pray"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الدعاء في الرخاء وكيف يكون</h3>
+    <p>آداب الدعاء في أحوال الرخاء لضمان استمراريته وقوته.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/45907/%D8%A7%D9%84%D8%AF%D8%B9%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AE%D8%A7%D8%A1-%D9%83%D9%8A%D9%81-%D9%8A%D9%83%D9%88%D9%86" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Lesson 42 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-dove"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم الصدقة الجارية عن المتصدق نفسه وغيره</h3>
+    <p>هل ينفع توجيه ثواب الصدقة لغير المتصدق وكيفية ذلك شرعًا.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/146253/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B5%D8%AF%D9%82%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B5%D8%AF%D9%82-%D9%86%D9%81%D8%B3%D9%87-%D9%88%D8%BA%D9%8A%D8%B1%D9%87" class="btn">قراءة المزيد</a>
+  </div>
+</div>
+<!-- 9 new Islamic lesson cards (new links) -->
+
+<!-- Card 1 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-users"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">المعيار الشرعي لصلة الأرحام</h3>
+    <p>بيان وجوب صلة الرحم ومراتبها وما يتعلق بها من أحكام.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/370873/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Card 2 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-user-secret"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم العادة السرية</h3>
+    <p>توضيح حكم الاستمناء ودور الشريعة في توجيه الشباب للزواج أو الصوم.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/7170/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-university"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">فوائد البنوك: هل هي ربا؟</h3>
+    <p>بيان أن فوائد البنوك التقليدية تدخل تحت حكم الربا ونتائج التعامل معها.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/58307/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Card 4 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-utensils"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">آداب الأكل والشرب</h3>
+    <p>جمع لآداب النبي عند تناول الطعام وما يُستحب تجنبه.</p>
+    <a href="https://www.islamweb.net/ar/fatawa/1120/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Card 5 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-graduation-cap"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">فضل طلب العلم ومذاكرته</h3>
+    <p>أهمية طلب العلم الشرعي وفضل المذاكرة وحضور مجالس العلم.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/399859/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Card 6 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-balance-scale"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">ما يلزم إذا تعددت الأيمان والنذور</h3>
+    <p>شرح كفارات الأيمان والوفاء بالنذور عند تعددها وحكم توحد السبب.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/152639/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Card 7 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-music-slash"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم الأغاني والموسيقى</h3>
+    <p>موقف الشرع من الأغاني المشتملة على معازف وحدود الحكم الفقهي فيها.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/315376/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Card 8 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-pray"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">حكم المداومة على التنفل بين الظهر والعصر</h3>
+    <p>حكم الصلوات النوافل بين الظهر والعصر وهل فيها كراهة أم لا.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/192557/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+
+<!-- Card 9 -->
+<div class="lesson-card fade-in">
+  <div class="lesson-img"><i class="fas fa-hand-peace"></i></div>
+  <div class="lesson-details">
+    <span class="lesson-date">2 رجب 1445</span>
+    <h3 class="lesson-title">الأدب النبوي عند تناول الطعام</h3>
+    <p>أدلة وآداب من سنة النبي في كيفية الأكل والأدب المرافق له.</p>
+    <a href="https://www.islamweb.net/ar/fatwa/16952/" class="btn" target="_blank" rel="noopener">قراءة المزيد</a>
+  </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="background-color: #f5f2eb;">
+        <div class="container">
+            <h2 class="section-title">من أنا</h2>
+            
+            <div class="about-content">
+                <div class="profile-img-container">
+                    <img src="WhatsApp Image 2025-08-17 at 14.56.28_016d90fb.jpg" alt="الشيخ محمد" class="profile-img">
+                </div>
+                
+                <div class="bio">
+                    <p class="bio-text">السلام عليكم ورحمة الله وبركاته، أنا المهندس محمد، داعية إسلامية، وأعمل في مجال الدعوة والإرشاد منذ أكثر من 7 عاماً.</p>
+                    <p class="bio-text">هدفي هو تبسيط العلوم الإسلامية وتقديمها بطريقة واضحة وسهلة للجميع، من خلال الكتب والدروس والمحاضرات التي أقدمها في هذا الموقع وفي مختلف المنصات.</p>
+                    <p class="bio-text">أسأل الله تعالى أن يجعل هذا العمل خالصاً لوجهه الكريم، وأن ينفع به المسلمين في جميع أنحاء العالم.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">اتصل بي</h2>
+            
+            <div class="contact-container">
+                <form class="contact-form fade-in">
+                    <div class="form-group">
+                        <label for="name" class="form-label">الاسم الكامل</label>
+                        <input type="text" id="name" class="form-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" class="form-label">البريد الإلكتروني</label>
+                        <input type="email" id="email" class="form-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject" class="form-label">الموضوع</label>
+                        <input type="text" id="subject" class="form-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" class="form-label">الرسالة</label>
+                        <textarea id="message" class="form-textarea" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">إرسال الرسالة</button>
+                </form>
+                
+                <div class="contact-info fade-in">
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>البريد الإلكتروني</h3>
+                            <p>mohamedahmedabosief@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>الهاتف</h3>
+                            <p>+201030958771</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.facebook.com/ELMAGEK11.M" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@Sheikh_mohamedAhmed" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-mosque"></i>
+                        <span>الشيخ محمد</span>
+                    </div>
+                    <p>موقع شخصي لنشر العلم والفوائد الإسلامية، والهدف هو تبسيط العلوم الشرعية لتكون في متناول الجميع.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#books">كتبي</a></li>
+                        <li><a href="#audio">الصوتيات</a></li>
+                        <li><a href="#videos">الفيديوهات</a></li>
+                        <li><a href="#adhkar">الأذكار</a></li>
+                        <li><a href="#lessons">الدروس</a></li>
+                        <li><a href="#about">من أنا</a></li>
+                        <li><a href="#contact">اتصل بي</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>الكتب الأكثر تحميلاً</h4>
+                    <ul>
+                        <li><a href="#">  أحكام التجويد</a></li>
+                        <li><a href="#"> كيف تكون مسلم يقتدي بالنبي و أصحابه</a></li>
+                        <li><a href="#"> اركان الاسلام والايمان</a></li>
+                        <li><a href="#"> التوحيد والعقيده</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 الشيخ محمد. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Dark/Light Mode Toggle
+            const themeToggle = document.querySelector('.theme-toggle');
+            const body = document.body;
+            const icon = themeToggle.querySelector('i');
+            
+            // Check for saved theme preference
+            if (localStorage.getItem('theme') === 'dark') {
+                body.classList.add('dark-mode');
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            }
+            
+            themeToggle.addEventListener('click', function() {
+                body.classList.toggle('dark-mode');
+                
+                if (body.classList.contains('dark-mode')) {
+                    localStorage.setItem('theme', 'dark');
+                    icon.classList.remove('fa-moon');
+                    icon.classList.add('fa-sun');
+                } else {
+                    localStorage.setItem('theme', 'light');
+                    icon.classList.remove('fa-sun');
+                    icon.classList.add('fa-moon');
+                }
+            });
+            
+            // Mobile Navigation Toggle
+            const navToggle = document.querySelector('.nav-toggle');
+            const nav = document.querySelector('nav');
+            
+            navToggle.addEventListener('click', function() {
+                nav.classList.toggle('active');
+            });
+            
+            // Adhkar Tabs
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const targetTab = this.getAttribute('data-tab');
+                    
+                    // Remove active class from all buttons and contents
+                    tabBtns.forEach(btn => btn.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button and corresponding content
+                    this.classList.add('active');
+                    document.getElementById(targetTab).classList.add('active');
+                });
+            });
+            
+            // Copy Dhikr Functionality
+            const copyBtns = document.querySelectorAll('.copy-btn');
+            
+            copyBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const dhikrText = this.parentElement.querySelector('.dhikr-text').textContent;
+                    
+                    navigator.clipboard.writeText(dhikrText).then(() => {
+                        const originalIcon = this.innerHTML;
+                        this.innerHTML = '<i class="fas fa-check"></i>';
+                        
+                        setTimeout(() => {
+                            this.innerHTML = originalIcon;
+                        }, 2000);
+                    });
+                });
+            });
+            
+            // Audio Player Functionality
+            const audioPlayer = {
+                audio: new Audio(),
+                isPlaying: false,
+                currentTrack: 0,
+                tracks: [],
+                
+                init: function() {
+                    this.tracks = Array.from(document.querySelectorAll('.playlist-item'));
+                    this.audio.volume = 1;
+                    
+                    // Set up event listeners
+                    document.getElementById('play-btn').addEventListener('click', () => this.togglePlay());
+                    document.getElementById('prev-btn').addEventListener('click', () => this.prevTrack());
+                    document.getElementById('next-btn').addEventListener('click', () => this.nextTrack());
+                    document.getElementById('volume-btn').addEventListener('click', () => this.toggleMute());
+                    document.getElementById('volume-slider').addEventListener('input', (e) => this.setVolume(e.target.value));
+                    document.getElementById('progress-container').addEventListener('click', (e) => this.setProgress(e));
+                    
+                    this.audio.addEventListener('timeupdate', () => this.updateProgress());
+                    this.audio.addEventListener('ended', () => this.nextTrack());
+                    
+                    // Set up playlist clicks
+                    this.tracks.forEach((track, index) => {
+                        track.addEventListener('click', () => {
+                            this.playTrack(index);
+                        });
+                    });
+                    
+                    // Load first track
+                    this.loadTrack(0);
+                },
+                
+                loadTrack: function(index) {
+                    this.currentTrack = index;
+                    const track = this.tracks[index];
+                    const src = track.getAttribute('data-src');
+                    const title = track.getAttribute('data-title');
+                    const desc = track.getAttribute('data-desc');
+                    
+                    this.audio.src = src;
+                    this.audio.load();
+                    
+                    // Update UI
+                    document.querySelector('.audio-title').textContent = title;
+                    document.querySelector('.audio-desc').textContent = desc;
+                    
+                    // Update active track in playlist
+                    this.tracks.forEach(t => t.classList.remove('active'));
+                    track.classList.add('active');
+                },
+                
+                togglePlay: function() {
+                    if (this.isPlaying) {
+                        this.pause();
+                    } else {
+                        this.play();
+                    }
+                },
+                
+                play: function() {
+                    this.audio.play();
+                    this.isPlaying = true;
+                    document.getElementById('play-btn').innerHTML = '<i class="fas fa-pause"></i>';
+                },
+                
+                pause: function() {
+                    this.audio.pause();
+                    this.isPlaying = false;
+                    document.getElementById('play-btn').innerHTML = '<i class="fas fa-play"></i>';
+                },
+                
+                playTrack: function(index) {
+                    this.pause();
+                    this.loadTrack(index);
+                    this.play();
+                },
+                
+                prevTrack: function() {
+                    let newIndex = this.currentTrack - 1;
+                    if (newIndex < 0) newIndex = this.tracks.length - 1;
+                    this.playTrack(newIndex);
+                },
+                
+                nextTrack: function() {
+                    let newIndex = this.currentTrack + 1;
+                    if (newIndex >= this.tracks.length) newIndex = 0;
+                    this.playTrack(newIndex);
+                },
+                
+                toggleMute: function() {
+                    this.audio.muted = !this.audio.muted;
+                    document.getElementById('volume-btn').innerHTML = this.audio.muted ? 
+                        '<i class="fas fa-volume-mute"></i>' : '<i class="fas fa-volume-up"></i>';
+                },
+                
+                setVolume: function(volume) {
+                    this.audio.volume = volume;
+                    this.audio.muted = (volume === 0);
+                    document.getElementById('volume-btn').innerHTML = (volume === 0) ? 
+                        '<i class="fas fa-volume-mute"></i>' : '<i class="fas fa-volume-up"></i>';
+                },
+                
+                setProgress: function(e) {
+                    const width = this.progressContainer.clientWidth;
+                    const clickX = e.offsetX;
+                    const duration = this.audio.duration;
+                    
+                    this.audio.currentTime = (clickX / width) * duration;
+                },
+                
+                updateProgress: function() {
+                    const { currentTime, duration } = this.audio;
+                    const progressPercent = (currentTime / duration) * 100;
+                    document.getElementById('progress').style.width = `${progressPercent}%`;
+                    
+                    // Update time display
+                    document.getElementById('current-time').textContent = this.formatTime(currentTime);
+                },
+                
+                formatTime: function(seconds) {
+                    let minutes = Math.floor(seconds / 60);
+                    seconds = Math.floor(seconds % 60);
+                    return `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                }
+            };
+            
+            // Initialize audio player
+            audioPlayer.init();
+            
+            // Video Player Functionality
+            const videoModal = document.getElementById('video-modal');
+            const closeModal = document.getElementById('close-modal');
+            const videoPlayer = document.getElementById('video-player');
+            const videoThumbnails = document.querySelectorAll('.video-thumbnail');
+            
+            // Open modal when clicking on video thumbnail
+            videoThumbnails.forEach(thumbnail => {
+                thumbnail.addEventListener('click', function() {
+                    const videoId = this.getAttribute('data-video-id');
+                    videoPlayer.innerHTML = `<iframe src="https://www.youtube.com/embed/${videoId}?autoplay=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+                    videoModal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+            
+            // Close modal
+            closeModal.addEventListener('click', function() {
+                videoModal.classList.remove('active');
+                videoPlayer.innerHTML = '';
+                document.body.style.overflow = 'auto';
+            });
+            
+            // Close modal when clicking outside
+            videoModal.addEventListener('click', function(e) {
+                if (e.target === videoModal) {
+                    videoModal.classList.remove('active');
+                    videoPlayer.innerHTML = '';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+            
+            // Scroll Animation
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            function checkFade() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('visible');
+                    }
+                });
+            }
+            
+            // Check on load and scroll
+            window.addEventListener('load', checkFade);
+            window.addEventListener('scroll', checkFade);
+            
+            // Smooth Scrolling for Navigation Links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        // Close mobile nav if open
+                        nav.classList.remove('active');
+                        
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Simple Search Functionality
+            const searchInput = document.querySelector('.search-input');
+            const searchBtn = document.querySelector('.search-btn');
+            const lessonCards = document.querySelectorAll('.lesson-card');
+            
+            function performSearch() {
+                const searchTerm = searchInput.value.toLowerCase().trim();
+                
+                lessonCards.forEach(card => {
+                    const title = card.querySelector('.lesson-title').textContent.toLowerCase();
+                    const content = card.querySelector('p').textContent.toLowerCase();
+                    
+                    if (title.includes(searchTerm) || content.includes(searchTerm)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            }
+            
+            searchBtn.addEventListener('click', performSearch);
+            searchInput.addEventListener('keyup', function(e) {
+                if (e.key === 'Enter') {
+                    performSearch();
+                }
+            });
+            
+            // Form Submission
+            const contactForm = document.querySelector('.contact-form');
+            
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Here you would normally send the form data to a server
+                alert('شكراً لك على رسالتك! سيتم الرد عليك في أقرب وقت ممكن.');
+                contactForm.reset();
+            });
+        });
+    </script>
+</body>
+</html>
